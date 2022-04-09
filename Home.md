@@ -23,6 +23,7 @@ Take away:
 ![image](https://user-images.githubusercontent.com/50104405/162593649-e6be8f5a-cdbf-47f5-9698-bf4e7c6f5ba7.png)
 
 * Update the maximum number of trees to 20.
+
 ![image](https://user-images.githubusercontent.com/50104405/162593773-711b45dd-d985-47fe-9e1e-8ddb6189f7ba.png)
 
 * Data partition node for splitting of data in training, validating and testing.
