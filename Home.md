@@ -2,7 +2,7 @@ Welcome to the Binary-Classification-using-Random-Forests-in-SAS-Enterprise-Mine
 
 File used: SAMPSIO.DMAGECR
 
-Diagram: 
+**Diagram: **
 
 ![image](https://user-images.githubusercontent.com/50104405/162593529-0186895e-27c5-4502-867f-4628cb8413d1.png)
 
@@ -12,11 +12,11 @@ Input Variables:
 
 Target variable is good_bad
 
-HP Forest (for Random Forest)
+**HP Forest (for Random Forest)**
 
 ![image](https://user-images.githubusercontent.com/50104405/162593557-2b23fcbf-9a2c-4c4e-8f86-958846de488c.png)
 
-Take away:
+**Take away:**
 
 * The misclassification rate plots begin to flatten after more than 20 trees are added to the forest. That is, once the forest contains 20 trees, adding more trees does not have a significant effect on the misclassification rate of the model. Using this information to specify a reasonable value for the Maximum Number of Trees property.
 
