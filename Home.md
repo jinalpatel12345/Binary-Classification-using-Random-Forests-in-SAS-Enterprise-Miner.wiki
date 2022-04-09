@@ -13,6 +13,7 @@ Input Variables:
 Target variable is good_bad
 
 HP Forest (for Random Forest)
+
 ![image](https://user-images.githubusercontent.com/50104405/162593557-2b23fcbf-9a2c-4c4e-8f86-958846de488c.png)
 
 Take away:
