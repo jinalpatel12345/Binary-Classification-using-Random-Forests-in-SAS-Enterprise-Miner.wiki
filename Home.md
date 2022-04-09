@@ -58,7 +58,7 @@ Target variable is good_bad
 * The score rankings overlay plot displays both train and validate statistics on the same axis
 ![image](https://user-images.githubusercontent.com/50104405/162595178-07977d90-235c-4075-87a1-33e5966602f9.png)
 
-
 * Output of the model
+
 ![image](https://user-images.githubusercontent.com/50104405/162595193-2f559631-1f6f-4ad9-9413-b05250a13da6.png)
 
